@@ -1,0 +1,27 @@
+# =====================
+# GLOBAL (SEMUA PROJECT)
+# =====================
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs (global)
+*.log
+
+# Environment (kalau ada di root)
+.env
+.env.*
+
+# Temporary / cache
+tmp/
+temp/
+.cache/
+
+# Coverage (testing)
+coverage/
